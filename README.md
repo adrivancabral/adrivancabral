@@ -37,7 +37,11 @@ Atualmente estou desenvolvendo minhas habilidades em programação e criando pro
 
 ### 📈 Linguagens mais utilizadas
 
+<div align="center">
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adrivancabral&layout=compact&theme=transparent&langs_count=6&title_color=067a58&text_color=fcf3e5&border_color=067a58)
+
+</div>
 
 ---
 
