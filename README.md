@@ -25,8 +25,18 @@ Atualmente estou desenvolvendo minhas habilidades em programação e criando pro
 
 ### 🛠️ Projetos em destaque
 
-- **Km Valioso:** Aplicação para cálculo de custos e lucros por quilômetro.
-- **Lenny Grana:** Projeto de gerenciamento financeiro pessoal.
+### 🚗 Km Valioso
+Aplicação para calcular custos e lucros por quilômetro. Cada quilômetro conta!
+
+[![Acessar projeto](https://img.shields.io/badge/Acessar-Projeto-067a58?style=for-the-badge)](https://adrivancabral.github.io/km-valioso/)
+
+[![Repositório](https://img.shields.io/badge/GitHub-Repositório-181717?style=for-the-badge&logo=github)](https://github.com/adrivancabral/km-valioso)
+
+### 🐶 Lenny Grana
+Projeto de gerenciamento financeiro pessoal, desenvolvido para organizar receitas, despesas e acompanhar a vida financeira.
+
+[![Repositório](https://img.shields.io/badge/GitHub-Repositório-181717?style=for-the-badge&logo=github)](https://github.com/adrivancabral/lenny-grana)
+
 
 ### 🎯 Objetivo
 
@@ -34,5 +44,5 @@ Conquistar minha primeira oportunidade como desenvolvedor e continuar evoluindo 
 
 ### 📫 Contato
 
-- [LinkedIn](https://www.linkedin.com/in/adrivan-cabral-746ba2222/)
+- [LinkedIn](https://www.linkedin.com/in/adrivan-de-azevedo-santos-cabral-746ba2222/)
 - [GitHub](https://github.com/adrivancabral)
