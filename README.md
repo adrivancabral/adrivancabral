@@ -7,8 +7,7 @@
 Atualmente estou desenvolvendo minhas habilidades em programação e criando projetos próprios para aplicar meus conhecimentos na prática.
 
 </div>
-
----
+--- 
 
 ### 🚀 Tecnologias e ferramentas
 
@@ -31,7 +30,6 @@ Atualmente estou desenvolvendo minhas habilidades em programação e criando pro
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adrivancabral&show_icons=true&theme=transparent&hide=contribs&count_private=false&title_color=067a58&icon_color=a6de73&text_color=fcf3e5&border_color=067a58)
 
 </div>
-
 ---
 
 ### 📈 Linguagens mais utilizadas
