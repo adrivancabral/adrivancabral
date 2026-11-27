@@ -17,6 +17,12 @@ Atualmente estou desenvolvendo minhas habilidades em programação e criando pro
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adrivancabral&show_icons=true&theme=dark&hide=contribs&count_private=false)
 
+
+### 📈 Linguagens mais utilizadas
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adrivancabral&layout=compact&theme=dark&langs_count=6)
+
+
 ### 🛠️ Projetos em destaque
 
 - **Km Valioso:** Aplicação para cálculo de custos e lucros por quilômetro.
