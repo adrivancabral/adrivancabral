@@ -13,10 +13,9 @@ Atualmente estou desenvolvendo minhas habilidades em programação e criando pro
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-
 ### 📊 Estatísticas do GitHub
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adrivancabral&show_icons=true&theme=dark&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adrivancabral&show_icons=true&theme=dark&hide=contribs&count_private=false)
 
 ### 🛠️ Projetos em destaque
 
