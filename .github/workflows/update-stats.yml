@@ -2,8 +2,12 @@ name: Update README cards
 
 on:
   schedule:
-    - cron: "0 3 * * *" 
+    - cron: "0 3 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: update-readme-cards-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -12,6 +16,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
 
       - name: Generate stats card
         uses: stats-organization/github-readme-stats-action@v2
@@ -36,5 +42,6 @@ jobs:
           git add profile/stats.svg profile/top-langs.svg
           if ! git diff --staged --quiet; then
             git commit -m "chore: update GitHub README cards"
-            git push
+            git pull --rebase --autostash origin main
+            git push origin main
           fi
