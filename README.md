@@ -29,7 +29,7 @@ Atualmente estou desenvolvendo minhas habilidades em programação e criando pro
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adrivancabral&show_icons=true&theme=transparent&hide=contribs&count_private=false&title_color=067a58&icon_color=a6de73&text_color=fcf3e5&border_color=067a58&v=2)
+![GitHub Stats](./profile/stats.svg?v=1)
 
 </div>
 
